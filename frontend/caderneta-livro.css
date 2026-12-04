@@ -169,3 +169,6 @@
 #livro-modal .lv-livro::after{width:180px !important;margin-left:-90px !important;background:linear-gradient(to right,transparent,rgba(0,0,0,.08) 27%,rgba(0,0,0,.22) 50%,rgba(0,0,0,.08) 73%,transparent) !important}
 /* lombada: so um vinco fino e suave no meio (como a dobra de uma caderneta) */
 #livro-modal .lv-livro::after{width:8px !important;margin-left:-4px !important;background:linear-gradient(to right,transparent,rgba(0,0,0,.2) 50%,transparent) !important}
+/* cromo colado: ao passar o rato o zoom nao pode ser cortado pelo espaco (bordas do cromo ficavam cortadas) */
+#livro-modal .lv-slot.tem{overflow:visible}
+#livro-modal .lv-slot.tem:hover{z-index:5}
