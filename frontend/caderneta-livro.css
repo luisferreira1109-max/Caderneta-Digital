@@ -164,8 +164,7 @@
 #livro-modal .lv-frente::after,#livro-modal .lv-verso::after{display:block !important;background:rgba(25,18,8,.7) !important;opacity:0;transition:none !important}
 #livro-modal .lv-folha.virando .lv-frente::after,#livro-modal .lv-folha.virando .lv-verso::after{animation:lv-som-ang .95s linear both}
 @keyframes lv-som-ang{0%{opacity:0}22%{opacity:.12}47%{opacity:1}72%{opacity:.12}100%{opacity:0}}
-/* TESTE (update 78): ?lvx=a|b|c|d desliga uma peca de cada vez */
-body.lvx-a #livro-modal .lv-livro::after{display:none !important}
-body.lvx-b #livro-modal .lv-frente::before,body.lvx-b #livro-modal .lv-verso::before{display:none !important}
-body.lvx-c #livro-modal .lv-sombra{display:none !important}
-body.lvx-d #livro-modal .lv-borda{display:none !important}
+/* sombra da lombada desenhada no proprio fundo da folha (sem camada extra, evita a linha a piscar) */
+#livro-modal .lv-frente::before,#livro-modal .lv-verso::before{display:none !important}
+#livro-modal .lv-frente{background-image:linear-gradient(to right,rgba(0,0,0,.22),rgba(0,0,0,.08) 40px,transparent 90px),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>") !important;background-repeat:no-repeat,repeat}
+#livro-modal .lv-verso{background-image:linear-gradient(to left,rgba(0,0,0,.22),rgba(0,0,0,.08) 40px,transparent 90px),url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .45  0 0 0 0 .4  0 0 0 0 .3  0 0 0 .09 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>") !important;background-repeat:no-repeat,repeat}
