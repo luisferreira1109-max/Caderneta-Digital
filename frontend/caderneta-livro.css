@@ -167,3 +167,5 @@
 /* sombra da lombada: uma so camada parada no meio do livro (nao nas folhas que viram) */
 #livro-modal .lv-frente::before,#livro-modal .lv-verso::before{display:none !important}
 #livro-modal .lv-livro::after{width:180px !important;margin-left:-90px !important;background:linear-gradient(to right,transparent,rgba(0,0,0,.08) 27%,rgba(0,0,0,.22) 50%,rgba(0,0,0,.08) 73%,transparent) !important}
+/* lombada: so um vinco fino e suave no meio (como a dobra de uma caderneta) */
+#livro-modal .lv-livro::after{width:8px !important;margin-left:-4px !important;background:linear-gradient(to right,transparent,rgba(0,0,0,.2) 50%,transparent) !important}
