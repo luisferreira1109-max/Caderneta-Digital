@@ -1,6 +1,7 @@
 /* Caderneta em livro: capa que abre, folhas a virar, índice clicável.
    Usa: sb (Supabase), ESCALOES, CROMOS_IMAGENS, CROMOS_DISPONIVEIS, abrirCromoImg (do dashboard). */
 (function () {
+  try { var _x = /[?&]lvx=([a-d])/.exec(location.search); if (_x) document.body.classList.add('lvx-' + _x[1]); } catch (e) {}
   var NOMES = { fcps: 'FC Paço de Sousa', ccrdsv: 'CCRDSV Irivo Penafiel' };
   var estado = null;
   function nm(t) { return String(t).replace(/\s+Forma[cç][aã]o$/i, ''); }

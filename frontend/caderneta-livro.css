@@ -164,3 +164,8 @@
 #livro-modal .lv-frente::after,#livro-modal .lv-verso::after{display:block !important;background:rgba(25,18,8,.7) !important;opacity:0;transition:none !important}
 #livro-modal .lv-folha.virando .lv-frente::after,#livro-modal .lv-folha.virando .lv-verso::after{animation:lv-som-ang .95s linear both}
 @keyframes lv-som-ang{0%{opacity:0}22%{opacity:.12}47%{opacity:1}72%{opacity:.12}100%{opacity:0}}
+/* TESTE (update 78): ?lvx=a|b|c|d desliga uma peca de cada vez */
+body.lvx-a #livro-modal .lv-livro::after{display:none !important}
+body.lvx-b #livro-modal .lv-frente::before,body.lvx-b #livro-modal .lv-verso::before{display:none !important}
+body.lvx-c #livro-modal .lv-sombra{display:none !important}
+body.lvx-d #livro-modal .lv-borda{display:none !important}
